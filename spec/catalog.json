@@ -8,6 +8,7 @@
       "behavior": "用户通过 GitHub 模板创建新仓并克隆，安装 mise 后即可从已生成的宿主配置完成首次安装。",
       "acceptance": [
         "在未安装 Python 的新检出执行登记的 harness-setup，可从工作树外的安装目录运行所选发行工具。",
+        "运行 harness-setup 选版时，已有 gh 登录的开发者无需另行导出令牌。首装和重装均沿用显式 CI 身份，无登录时保留公开安装入口。模板和选版收据不含凭据。",
         "main 的首次安装和 CI 使用正式发布的 Chrono 组件，dev 使用组件开发线发布的预览版。",
         "绿色模板的分发树不含安装工作流或宿主启用选项。专用验收仓对固定正式提交执行 Ubuntu 与 macOS 首次安装，并核对真实宿主绑定。"
       ],
@@ -17,6 +18,7 @@
       ],
       "evidence": [
         "https://github.com/chrono-harness/chrono-harness-template/issues/65",
+        "https://github.com/chrono-harness/chrono-harness-template/issues/243",
         "https://github.com/chrono-harness/chrono-harness-template/issues/164"
       ]
     },
