@@ -139,7 +139,7 @@
         "id": "installed-ci",
         "location": ".chrono-harness/bin/chrono-ci",
         "presence": "present",
-        "sha256": "0fdc91425c921c9c094daa9ef76e9c156c401a043bbb96682dcd7bc3df27b2a1"
+        "sha256": "55c43b8b133ac9c5d23fd227180fe37e299d59437a5793fd12eb76bb1f8cc13a"
       },
       {
         "id": "installed-judge-ci",
@@ -399,7 +399,7 @@
       "version_argv": [
         "--version"
       ],
-      "expected_version": "chrono-ci 0.1.31"
+      "expected_version": "chrono-ci 0.1.33"
     },
     {
       "id": "chrono-judge-cost",
