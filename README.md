@@ -9,6 +9,8 @@ mise trust
 mise run harness-setup
 ```
 
+When setup needs GitHub release metadata, it uses the supplied CI credentials or your existing `gh` login for github.com. Check it with `gh auth status --hostname github.com`. Without credentials, public queries share GitHub's anonymous rate limit. Keep tokens out of template answers and version files.
+
 Setup reads the GitHub repository and default branch from `origin`. Run `mise current` to see the installed tools. Open `AGENTS.md` or `CLAUDE.md` for this project's working instructions. The project starts in English. You can [switch the generated guides and GitHub forms to Simplified Chinese](.chrono-harness/TEMPLATE.md#language).
 
 The template's `main` branch pins each component to a specific stable release. Its `dev` branch installs previews. Setup verifies the SHA-256 for your platform. You can also save a different channel or an exact version per tool. [Version selection](.chrono-harness/TEMPLATE.md#tool-versions) · [Component release roadmap](https://github.com/chrono-harness/chrono-harness-main/issues/15)
