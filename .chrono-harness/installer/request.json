@@ -8,7 +8,7 @@
     {
       "command": "chrono-ci",
       "repository": "chrono-harness/chrono-harness-ci",
-      "selector": "v0.1.34"
+      "selector": "v0.1.36"
     },
     {
       "command": "chrono-diagnostics",
@@ -18,12 +18,12 @@
     {
       "command": "chrono-distribution",
       "repository": "chrono-harness/chrono-harness-distribution",
-      "selector": "v0.1.14"
+      "selector": "v0.1.15"
     },
     {
       "command": "chrono-harness",
       "repository": "chrono-harness/chrono-harness-runner",
-      "selector": "v0.1.43"
+      "selector": "v0.1.44"
     },
     {
       "command": "chrono-host-bootstrap",
@@ -33,12 +33,12 @@
     {
       "command": "chrono-host-release",
       "repository": "chrono-harness/chrono-harness-host-release",
-      "selector": "v0.1.26"
+      "selector": "v0.1.27"
     },
     {
       "command": "chrono-inputs",
       "repository": "chrono-harness/chrono-harness-inputs",
-      "selector": "v0.1.20"
+      "selector": "v0.1.21"
     },
     {
       "command": "chrono-instructions",
@@ -103,7 +103,7 @@
     {
       "command": "chrono-worktree",
       "repository": "chrono-harness/chrono-harness-worktree",
-      "selector": "v0.1.29"
+      "selector": "v0.1.30"
     }
   ],
   "selection": "receipt",
